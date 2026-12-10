@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-07T09:47:18+08:00",
-  "updated_date": "2026-12-07 09:47 (台灣時間)",
-  "total": 1821,
-  "with_image_count": 1656,
+  "updated_at": "2026-12-10T16:45:18+08:00",
+  "updated_date": "2026-12-10 16:45 (台灣時間)",
+  "total": 1812,
+  "with_image_count": 1646,
   "kind_counts": {
-    "venue": 1623,
-    "event": 198
+    "venue": 1615,
+    "event": 197
   },
   "category_counts": {
-    "amusement": 166,
-    "kids_museum": 496,
-    "parent_center": 146,
-    "park": 815,
-    "festival": 23,
-    "course": 31,
-    "activity": 129,
-    "market": 6,
+    "amusement": 165,
+    "kids_museum": 487,
+    "parent_center": 147,
+    "park": 816,
+    "festival": 25,
+    "course": 30,
+    "activity": 126,
+    "market": 7,
     "contest": 9
   },
   "cities_covered": 22,
@@ -27,10 +27,16 @@
       "used": 44
     },
     {
+      "source": "文化部全國藝文活動",
+      "status": "guarded_fallback",
+      "fetched": 0,
+      "used": 173
+    },
+    {
       "source": "臺北旅遊網 Open API (活動)",
       "status": "ok",
-      "fetched": 14,
-      "used": 14
+      "fetched": 13,
+      "used": 13
     },
     {
       "source": "高雄市政府兒福中心",
@@ -47,14 +53,8 @@
     {
       "source": "交通部觀光署觀光雙年曆",
       "status": "ok",
-      "fetched": 5,
-      "used": 5
-    },
-    {
-      "source": "文化部全國藝文活動",
-      "status": "ok",
-      "fetched": 187,
-      "used": 187
+      "fetched": 7,
+      "used": 7
     },
     {
       "source": "臺南旅遊網 Open Data",
@@ -65,8 +65,8 @@
     {
       "source": "全台親子景點公開彙整",
       "status": "ok",
-      "fetched": 1505,
-      "used": 1505
+      "fetched": 1493,
+      "used": 1493
     }
   ]
 }
